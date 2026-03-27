@@ -129,6 +129,8 @@
 
 - [PanSou](http://www.pansou.com/) - 国内老牌的百度网盘搜索引擎,百度网盘,乐视云盘搜索,迅雷快传,可乐云盘,华为网盘等多种优秀网盘搜索集一身。
 
+- [搜网盘](https://so.joestudy.net/) - 多网盘聚合搜索引擎，支持夸克网盘、阿里云盘、百度网盘资源搜索，免注册，实时搜索。
+
 ### 截图
 - [Snipaste](https://www.snipaste.com/) - 截图 + 贴图工具。 ![Freeware][Freeware Icon] ![Windows store][Store Icon] ![OS][OS Icon]
 
